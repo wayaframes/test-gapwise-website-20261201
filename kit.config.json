@@ -1,0 +1,143 @@
+{
+  "design": {
+    "name": "Gapwise",
+    "colors": {
+      "background": "#ffffff",
+      "surface": "#f1f6f6",
+      "text": "#1c2120",
+      "muted": "#4d5856",
+      "accent": "#0b6870",
+      "on_accent": "#ffffff",
+      "border": "#d3dddc",
+      "focus": "#0b6870"
+    },
+    "type": {
+      "heading": {
+        "family": "system sans",
+        "weight": 700
+      },
+      "body": {
+        "family": "system sans"
+      }
+    },
+    "shape": {
+      "radius": 12,
+      "button": "rounded, solid teal, white label",
+      "density": "airy"
+    },
+    "tone": [
+      "calm",
+      "plain",
+      "warm",
+      "practical"
+    ],
+    "copy": [
+      "one column hero with one main booking button",
+      "a visible price next to the buttons with 'no contract'",
+      "big plain section headings with lots of space"
+    ]
+  },
+  "name": "Gapwise",
+  "url": "https://wayaframes.github.io/test-gapwise-website-20261201/",
+  "description": "Gapwise texts your waiting patients when a patient cancels, until one takes the slot. For independent dental practices. $149 a month, no contract.",
+  "audience": "Independent dental practices and their office managers",
+  "offer": {
+    "price": 149,
+    "currency": "USD",
+    "period": "month",
+    "terms": "per practice, no contract",
+    "description": "Gapwise texting your waiting patients for every cancelled slot you send"
+  },
+  "booking": {
+    "url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true"
+  },
+  "posthog": {
+    "key": "",
+    "host": "https://us.i.posthog.com"
+  },
+  "ai_crawlers": "allow",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Gapwise: Fill cancelled dental slots by text",
+      "description": "Gapwise texts your waiting patients when a patient cancels, until one takes the slot. For independent dental practices. $149 a month, no contract."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Gapwise know when a patient cancels?",
+      "a": "Your practice sends us the cancelled slot, by file or by copying it over. We do not connect to your practice software."
+    },
+    {
+      "q": "Who gets the text?",
+      "a": "Patients on your own waiting list who have agreed to hear about earlier times. We text them one by one until someone takes the slot."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "$149 per practice per month, with no contract. You can stop at the end of any month."
+    },
+    {
+      "q": "Will patients be annoyed by the texts?",
+      "a": "We do not know yet. We are running a small pilot now and counting how many patients opt out; any patient can opt out at any time."
+    },
+    {
+      "q": "How many cancelled slots will it fill?",
+      "a": "We have no results to share yet. Gapwise is new, and the pilot is measuring exactly this."
+    },
+    {
+      "q": "Do my front-desk staff have to do anything?",
+      "a": "They send us each cancellation. Gapwise does the texting and tells them who took the slot."
+    }
+  ],
+  "page": {
+    "h1": "Fill cancelled dental slots by text",
+    "lead": "Gapwise fills cancelled dental appointments by text. When a patient cancels, your practice sends us the open slot and we text your waiting list until someone takes it. It is for independent dental practices, at $149 per practice per month, with no contract.",
+    "eyebrow": "For independent dental practices",
+    "cta": {
+      "book": "Book a 20-minute call"
+    },
+    "price_note": "$149 per practice per month. No contract.",
+    "price_unit": "per practice, per month",
+    "price_points": [
+      "Texts to your waiting patients for every cancelled slot you send",
+      "No contract: stop at the end of any month",
+      "No change to your practice software"
+    ],
+    "how_title": "How it works",
+    "steps": [
+      {
+        "title": "A patient cancels",
+        "text": "Your front desk sends the open slot to Gapwise, by file or by copying it over."
+      },
+      {
+        "title": "We text your waiting list",
+        "text": "Gapwise texts the patients on your waiting list, one by one, offering the earlier time."
+      },
+      {
+        "title": "Someone takes the slot",
+        "text": "The first patient to say yes gets the appointment, and your front desk hears who it is."
+      }
+    ],
+    "who": [
+      "Gapwise is for independent dental practices, and for the office managers who spend their mornings calling patients to fill a cancelled chair.",
+      "It was started by Dara Whitfield, who spent six years at a dental front desk making those calls herself."
+    ],
+    "limits": [
+      "Gapwise does not connect to your practice software; your front desk sends each cancellation.",
+      "It only texts patients on your own waiting list who have agreed to hear about earlier times.",
+      "We have no results to share yet. Gapwise is new, and a small pilot is measuring how many slots it fills and how many patients opt out."
+    ],
+    "faq_title": "Questions people ask",
+    "final": {
+      "title": "Talk to us about your cancelled slots",
+      "text": "A 20-minute call to see whether Gapwise fits your practice."
+    }
+  },
+  "lang": "en",
+  "legal": {
+    "owner": "Gapwise"
+  },
+  "footer": {
+    "note": "TEST page built to check the website tooling. Not a live offer."
+  }
+}

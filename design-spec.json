@@ -1,0 +1,45 @@
+{
+  "name": "Gapwise",
+  "references": [
+    {
+      "site": "https://linear.app",
+      "likes": ["one big plain headline with two buttons under it", "sharp, neutral type and very little decoration", "short, confident lines"],
+      "avoid": ["the dark, techy look"]
+    },
+    {
+      "site": "https://mailchimp.com",
+      "likes": ["one strong colour that makes the main button obvious", "warm, reassuring words", "the price shown plainly with 'cancel any time' next to it"],
+      "avoid": ["promotional discount banners", "logo strips and star ratings"]
+    },
+    {
+      "site": "https://basecamp.com",
+      "likes": ["plain-spoken, conversational writing", "lots of white space and big section headings", "rounded tiles"],
+      "avoid": ["busy illustrated thumbnails and stickers"]
+    }
+  ],
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#f1f6f6",
+    "text": "#1c2120",
+    "muted": "#4d5856",
+    "accent": "#0b6870",
+    "on_accent": "#ffffff",
+    "border": "#d3dddc",
+    "focus": "#0b6870"
+  },
+  "colors_dark": null,
+  "type": {
+    "heading": { "family": "system sans", "weight": 700 },
+    "body": { "family": "system sans" }
+  },
+  "shape": { "radius": 12, "button": "rounded, solid teal, white label", "density": "airy" },
+  "tone": ["calm", "plain", "warm", "practical"],
+  "copy": ["one column hero with one main booking button", "a visible price next to the buttons with 'no contract'", "big plain section headings with lots of space"],
+  "do_not_copy": [
+    "No text, images, logos, icons or exact layouts from the reference sites. Only general patterns: colour feeling, type feeling, spacing, shape.",
+    "dark backgrounds",
+    "discount banners",
+    "logo strips, star ratings or testimonials",
+    "illustrated stickers"
+  ]
+}

@@ -1,0 +1,37 @@
+# Gapwise
+
+> Gapwise texts your waiting patients when a patient cancels, until one takes the slot. For independent dental practices. $149 a month, no contract.
+
+Who it is for: Independent dental practices and their office managers
+
+Price: $149 per month. per practice, no contract
+
+## Pages
+
+- [Gapwise: Fill cancelled dental slots by text](https://wayaframes.github.io/test-gapwise-website-20261201/): Gapwise texts your waiting patients when a patient cancels, until one takes the slot. For independent dental practices. $149 a month, no contract.
+
+## Common questions
+
+**Q: How does Gapwise know when a patient cancels?**
+
+A: Your practice sends us the cancelled slot, by file or by copying it over. We do not connect to your practice software.
+
+**Q: Who gets the text?**
+
+A: Patients on your own waiting list who have agreed to hear about earlier times. We text them one by one until someone takes the slot.
+
+**Q: What does it cost?**
+
+A: $149 per practice per month, with no contract. You can stop at the end of any month.
+
+**Q: Will patients be annoyed by the texts?**
+
+A: We do not know yet. We are running a small pilot now and counting how many patients opt out; any patient can opt out at any time.
+
+**Q: How many cancelled slots will it fill?**
+
+A: We have no results to share yet. Gapwise is new, and the pilot is measuring exactly this.
+
+**Q: Do my front-desk staff have to do anything?**
+
+A: They send us each cancellation. Gapwise does the texting and tells them who took the slot.
