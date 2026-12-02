@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbfd"/>
+      <stop offset="1" stop-color="#eaf3f9"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a6aa1" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#0a6aa1" stop-opacity="0.13"/>
+      <stop offset="0.78" stop-color="#0a6aa1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2d5f80" flood-opacity="0.10"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#0a6aa1" flood-opacity="0.22"/>
+    </filter>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="slot"><rect x="740" y="482" width="560" height="104" rx="24"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- gentle background shapes -->
+  <circle cx="1180" cy="470" r="420" fill="#e3eff7"/>
+  <circle cx="1480" cy="120" r="180" fill="#ffffff" opacity="0.7"/>
+  <circle cx="660" cy="880" r="150" fill="#ffffff" opacity="0.6"/>
+  <rect x="1360" y="760" width="260" height="260" rx="130" fill="#dcebf5" opacity="0.7"/>
+  <circle cx="1460" cy="380" r="10" fill="#bcd8ea"/>
+  <circle cx="700" cy="230" r="8" fill="#bcd8ea"/>
+  <circle cx="1530" cy="640" r="6" fill="#bcd8ea"/>
+
+  <!-- the day, as a column of rounded cards -->
+  <g transform="rotate(-4 1020 500)">
+    <g transform="translate(0 56)">
+    <!-- header pill: the day -->
+    <rect x="740" y="96" width="220" height="44" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+    <circle cx="770" cy="118" r="9" fill="#0a6aa1" opacity="0.8"/>
+    <rect x="792" y="112" width="140" height="12" rx="6" fill="#d3e1eb"/>
+
+    <!-- card 1 -->
+    <rect x="740" y="166" width="560" height="104" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="772" y="198" width="80" height="40" rx="12" fill="#f2f7fb"/>
+    <rect x="788" y="212" width="48" height="12" rx="6" fill="#bcd0de"/>
+    <circle cx="896" cy="218" r="20" fill="#e3eff7"/>
+    <rect x="932" y="202" width="200" height="14" rx="7" fill="#cddbe6"/>
+    <rect x="932" y="226" width="130" height="12" rx="6" fill="#e2ebf2"/>
+
+    <!-- card 2 -->
+    <rect x="740" y="296" width="560" height="104" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="772" y="328" width="80" height="40" rx="12" fill="#f2f7fb"/>
+    <rect x="788" y="342" width="48" height="12" rx="6" fill="#bcd0de"/>
+    <circle cx="896" cy="348" r="20" fill="#e3eff7"/>
+    <rect x="932" y="332" width="170" height="14" rx="7" fill="#cddbe6"/>
+    <rect x="932" y="356" width="110" height="12" rx="6" fill="#e2ebf2"/>
+
+    </g>
+    <!-- card 3: the opened slot, filling -->
+    <g filter="url(#glow)">
+      <rect x="740" y="482" width="560" height="104" rx="24" fill="#ffffff"/>
+    </g>
+    <g clip-path="url(#slot)">
+      <rect x="740" y="482" width="560" height="104" fill="url(#fill)"/>
+    </g>
+    <rect x="741.5" y="483.5" width="557" height="101" rx="22.5" fill="none" stroke="#0a6aa1" stroke-width="3"/>
+    <rect x="772" y="514" width="80" height="40" rx="12" fill="#ffffff"/>
+    <rect x="788" y="528" width="48" height="12" rx="6" fill="#0a6aa1" opacity="0.55"/>
+    <circle cx="896" cy="534" r="20" fill="#ffffff"/>
+    <circle cx="896" cy="534" r="20" fill="none" stroke="#0a6aa1" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="932" y="518" width="190" height="14" rx="7" fill="#0a6aa1" opacity="0.35"/>
+    <rect x="932" y="542" width="120" height="12" rx="6" fill="#0a6aa1" opacity="0.18"/>
+    <!-- check mark badge -->
+    <circle cx="1238" cy="534" r="28" fill="#0a6aa1"/>
+    <path d="M1225 535 L1234 544 L1252 524" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- card 4 -->
+    <rect x="740" y="612" width="560" height="104" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="772" y="644" width="80" height="40" rx="12" fill="#f2f7fb"/>
+    <rect x="788" y="658" width="48" height="12" rx="6" fill="#bcd0de"/>
+    <circle cx="896" cy="664" r="20" fill="#e3eff7"/>
+    <rect x="932" y="648" width="210" height="14" rx="7" fill="#cddbe6"/>
+    <rect x="932" y="672" width="100" height="12" rx="6" fill="#e2ebf2"/>
+
+    <!-- card 5, fading out -->
+    <g opacity="0.55">
+      <rect x="740" y="742" width="560" height="104" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+      <rect x="772" y="774" width="80" height="40" rx="12" fill="#f2f7fb"/>
+      <rect x="788" y="788" width="48" height="12" rx="6" fill="#bcd0de"/>
+      <circle cx="896" cy="794" r="20" fill="#e3eff7"/>
+      <rect x="932" y="778" width="150" height="14" rx="7" fill="#cddbe6"/>
+    </g>
+  </g>
+
+  <!-- the slot lifts slightly out of the column: small floating message tiles feeding it -->
+  <g>
+    <rect x="1346" y="404" width="150" height="56" rx="20" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="1366" y="420" width="96" height="10" rx="5" fill="#d3e1eb"/>
+    <rect x="1366" y="438" width="62" height="10" rx="5" fill="#e2ebf2"/>
+    <rect x="1392" y="594" width="110" height="48" rx="20" fill="#0a6aa1" opacity="0.9" filter="url(#shadow)"/>
+    <rect x="1412" y="612" width="70" height="10" rx="5" fill="#ffffff" opacity="0.85"/>
+    <path d="M1340 452 Q1312 480 1316 500" stroke="#0a6aa1" stroke-opacity="0.35" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <path d="M1388 610 Q1350 600 1324 580" stroke="#0a6aa1" stroke-opacity="0.35" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+  </g>
+</svg>

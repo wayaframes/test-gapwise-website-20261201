@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#f6fafd"/>
+      <stop offset="0.55" stop-color="#f2f7fb"/>
+      <stop offset="1" stop-color="#e9f2f8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f1f7"/>
+      <stop offset="1" stop-color="#dde9f2"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcedf8"/>
+      <stop offset="0.6" stop-color="#f3f9fc"/>
+      <stop offset="1" stop-color="#fffbf0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf5" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fffdf5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a7db6"/>
+      <stop offset="1" stop-color="#0a6aa1"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f0f6"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7f2ea"/>
+      <stop offset="1" stop-color="#e5dccd"/>
+    </linearGradient>
+    <clipPath id="glass"><rect x="990" y="130" width="520" height="484" rx="6"/></clipPath>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="softer" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="haze" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <!-- room -->
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+  <rect y="790" width="1600" height="210" fill="url(#floor)"/>
+  <rect y="786" width="1600" height="6" fill="#e2ecf3"/>
+  <!-- warm morning glow -->
+  <circle cx="1260" cy="330" r="420" fill="#fff8e6" opacity="0.55" filter="url(#softer)"/>
+
+  <!-- window -->
+  <rect x="972" y="112" width="556" height="520" rx="14" fill="#ffffff"/>
+  <rect x="990" y="130" width="520" height="484" rx="6" fill="url(#sky)"/>
+  <!-- outside greenery, soft -->
+  <g clip-path="url(#glass)"><g filter="url(#haze)" opacity="0.75">
+    <ellipse cx="1080" cy="600" rx="150" ry="90" fill="#cfe4d3"/>
+    <ellipse cx="1300" cy="620" rx="190" ry="80" fill="#d8eadb"/>
+    <ellipse cx="1450" cy="580" rx="110" ry="110" fill="#c9e0cf"/>
+    <ellipse cx="1180" cy="200" rx="160" ry="50" fill="#ffffff"/>
+  </g></g>
+  <rect x="1244" y="130" width="12" height="484" fill="#ffffff"/>
+  <rect x="990" y="372" width="520" height="12" fill="#ffffff"/>
+  <rect x="972" y="620" width="556" height="20" rx="6" fill="#ffffff"/>
+  <rect x="972" y="638" width="556" height="6" fill="#dbe7f0"/>
+
+  <!-- sun beams across the room -->
+  <polygon points="990,130 1250,130 700,790 160,790" fill="url(#beam)" opacity="0.55"/>
+  <polygon points="1256,130 1510,130 1150,790 760,790" fill="url(#beam)" opacity="0.35"/>
+  <!-- light pool on floor -->
+  <polygon points="420,800 980,800 1120,990 300,990" fill="#ffffff" opacity="0.5" filter="url(#haze)"/>
+
+  <!-- cabinet with counter, far right -->
+  <g>
+    <rect x="1340" y="700" width="300" height="20" rx="6" fill="#ffffff"/>
+    <rect x="1350" y="718" width="290" height="140" fill="url(#white)"/>
+    <rect x="1350" y="786" width="290" height="2" fill="#d6e3ec"/>
+    <rect x="1490" y="718" width="2" height="140" fill="#d6e3ec"/>
+    <rect x="1400" y="748" width="56" height="6" rx="3" fill="#0a6aa1" opacity="0.7"/>
+    <rect x="1530" y="748" width="56" height="6" rx="3" fill="#0a6aa1" opacity="0.7"/>
+    <rect x="1400" y="814" width="56" height="6" rx="3" fill="#0a6aa1" opacity="0.7"/>
+    <rect x="1530" y="814" width="56" height="6" rx="3" fill="#0a6aa1" opacity="0.7"/>
+    <!-- a jar and folded towels -->
+    <rect x="1380" y="652" width="44" height="50" rx="10" fill="#ffffff" stroke="#d6e3ec" stroke-width="2"/>
+    <rect x="1440" y="676" width="90" height="12" rx="6" fill="#ffffff" stroke="#d6e3ec" stroke-width="2"/>
+    <rect x="1446" y="664" width="80" height="12" rx="6" fill="#e3eff7"/>
+  </g>
+  <ellipse cx="1490" cy="870" rx="170" ry="14" fill="#9fb6c6" opacity="0.25" filter="url(#haze)"/>
+
+  <!-- plant by the window -->
+  <ellipse cx="1210" cy="880" rx="80" ry="12" fill="#8aa3b5" opacity="0.3" filter="url(#haze)"/>
+  <g>
+    <path d="M1206 780 C1170 700 1120 660 1080 640 C1130 650 1190 690 1214 770 Z" fill="#6f9f7c"/>
+    <path d="M1212 780 C1200 680 1220 600 1250 560 C1240 620 1236 700 1222 780 Z" fill="#7fae8a"/>
+    <path d="M1216 780 C1250 700 1300 660 1340 650 C1300 676 1258 720 1226 784 Z" fill="#5f9270"/>
+    <path d="M1208 782 C1160 740 1120 730 1090 734 C1130 720 1180 730 1214 772 Z" fill="#8bbb95"/>
+    <path d="M1216 778 C1236 720 1280 700 1310 706 C1276 716 1246 744 1224 786 Z" fill="#7fae8a"/>
+    <path d="M1210 776 C1186 700 1176 640 1186 600 C1200 650 1210 710 1220 776 Z" fill="#5f9270"/>
+    <path d="M1164 776 L1260 776 L1248 876 Q1246 884 1236 884 L1188 884 Q1178 884 1176 876 Z" fill="url(#pot)"/>
+  </g>
+
+  <!-- soft shadow under chair -->
+  <ellipse cx="840" cy="878" rx="300" ry="26" fill="#7d97aa" opacity="0.35" filter="url(#soft)"/>
+
+  <!-- overhead light arm -->
+  <g>
+    <rect x="770" y="0" width="16" height="190" fill="#ffffff"/>
+    <rect x="766" y="186" width="24" height="16" rx="6" fill="#e6eff6"/>
+    <path d="M778 196 L700 330" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M778 196 L700 330" stroke="#e1ebf2" stroke-width="4" stroke-linecap="round" transform="translate(5 2)"/>
+    <ellipse cx="690" cy="356" rx="74" ry="34" fill="#ffffff"/>
+    <ellipse cx="690" cy="366" rx="60" ry="18" fill="#eaf3f9"/>
+    <ellipse cx="690" cy="366" rx="40" ry="10" fill="#fffaf0"/>
+  </g>
+
+  <!-- dental chair -->
+  <g>
+    <!-- base -->
+    <path d="M700 872 Q700 852 724 852 L960 852 Q984 852 984 872 Z" fill="#ffffff"/>
+    <rect x="700" y="866" width="284" height="8" rx="4" fill="#dce8f0"/>
+    <rect x="808" y="740" width="64" height="120" rx="14" fill="url(#white)"/>
+    <rect x="836" y="740" width="8" height="120" fill="#e3edf4"/>
+    <!-- seat shell -->
+    <path d="M640 742 L960 742 Q1000 742 1030 760 L1110 812 Q1124 822 1110 828 L1060 828 L990 790 L660 790 Q620 790 620 766 Q620 742 640 742 Z" fill="#ffffff"/>
+    <!-- seat cushion -->
+    <path d="M652 708 L940 708 Q980 708 1010 724 L1112 784 Q1128 796 1112 804 L1072 804 L990 760 L660 760 Q632 760 632 734 Q632 708 652 708 Z" fill="url(#seat)"/>
+    <path d="M660 712 L940 712 Q972 712 1000 726" stroke="#4fa0cf" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <!-- backrest, reclined -->
+    <path d="M648 716 L586 520 Q580 498 600 492 L640 482 Q660 478 666 500 L716 708 Z" fill="url(#seat)"/>
+    <path d="M598 500 L652 486" stroke="#4fa0cf" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <!-- headrest -->
+    <rect x="572" y="428" width="74" height="48" rx="22" fill="url(#seat)" transform="rotate(-14 609 452)"/>
+    <rect x="600" y="470" width="10" height="26" rx="4" fill="#dfe9f1" transform="rotate(-14 605 483)"/>
+    <!-- armrest -->
+    <rect x="728" y="668" width="150" height="20" rx="10" fill="#ffffff"/>
+    <rect x="784" y="684" width="14" height="30" rx="5" fill="#e6eff6"/>
+    <!-- side tray arm -->
+    <path d="M968 742 L1000 600" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <rect x="950" y="578" width="140" height="18" rx="9" fill="#ffffff"/>
+    <rect x="958" y="594" width="124" height="6" rx="3" fill="#dbe7f0"/>
+    <rect x="982" y="568" width="40" height="10" rx="5" fill="#e3eff7"/>
+    <rect x="1030" y="570" width="34" height="8" rx="4" fill="#cfe2ef"/>
+  </g>
+
+  <!-- gentle edge vignette, very light -->
+  <rect width="1600" height="1000" fill="#ffffff" opacity="0.04"/>
+</svg>
