@@ -74,7 +74,7 @@
     },
     {
       "q": "What does it cost?",
-      "a": "$149 per practice per month, with no contract. You can stop at the end of any month."
+      "a": "$149 per practice per month, month to month, with no contract and no setup fee. You can stop whenever you want."
     },
     {
       "q": "Will patients be annoyed by the texts?",
@@ -90,18 +90,18 @@
     }
   ],
   "page": {
-    "h1": "Fill cancelled dental slots by text",
-    "lead": "Gapwise fills cancelled dental appointments by text. When a patient cancels, your practice sends us the open slot and we text your waiting list until someone takes it. It is for independent dental practices, at $149 per practice per month, with no contract.",
+    "h1": "Keep your chairs full when patients cancel.",
+    "lead": "When a patient cancels, your front desk sends us the open slot. Gapwise texts the patients on your waiting list, one by one, until someone takes it.",
     "eyebrow": "For independent dental practices",
     "cta": {
-      "book": "Book a 20-minute call"
+      "book": "Book a call"
     },
-    "price_note": "$149 per practice per month. No contract.",
-    "price_unit": "per practice, per month",
+    "price_note": "$149 per practice per month. Month to month, no contract, no setup fee.",
+    "price_unit": "per practice per month",
     "price_points": [
-      "Texts to your waiting patients for every cancelled slot you send",
-      "No contract: stop at the end of any month",
-      "No change to your practice software"
+      "Month to month, no contract",
+      "No setup fee",
+      "Stop whenever you want"
     ],
     "how_title": "How it works",
     "steps": [
@@ -129,7 +129,7 @@
     ],
     "faq_title": "Questions people ask",
     "final": {
-      "title": "Talk to us about your cancelled slots",
+      "title": "Ready to try it at your practice?",
       "text": "A 20-minute call to see whether Gapwise fits your practice."
     }
   },
@@ -139,5 +139,8 @@
   },
   "footer": {
     "note": "TEST page built to check the website tooling. Not a live offer."
-  }
+  },
+  "logo": "assets/logo.svg",
+  "favicon": "assets/favicon.svg",
+  "image": "assets/img/share-1200x630.jpg"
 }
